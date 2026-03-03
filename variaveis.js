@@ -83,5 +83,7 @@ function frutas(){
     console.log('a fruta na posição 1 é',frutas[1]);
     console.log(frutas.length);
     console.log('o total de registros é de ',frutas.length+1, 'frutas.');
+    frutas.unshift('cereja');
+    console.log(frutas);
     return frutas;
 }
